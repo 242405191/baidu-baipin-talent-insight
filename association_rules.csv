@@ -1,0 +1,2 @@
+antecedents,consequents,antecedent support,consequent support,support,confidence,lift,representativity,leverage,conviction,zhangs_metric,jaccard,certainty,kulczynski
+frozenset({'深度学习'}),frozenset({'机器学习'}),0.06175115207373272,0.08847926267281106,0.03225806451612903,0.5223880597014925,5.904073383084577,1.0,0.026794368111448533,1.9084965437788017,0.8852932921695201,0.2734375,0.47602734557747156,0.4434856965174129
